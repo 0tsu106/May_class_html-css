@@ -4,33 +4,28 @@ theme: base
 paginate: true
 size: 16:9
 title: はじめての HTML と CSS
-description: 2時間半でポートフォリオの土台を作る初心者向け Marp スライド
+description: HTML/CSS の基本を学び、ポートフォリオ作例を読めるようになる初心者向け Marp スライド
 style: |
   :root {
-    --bg: #0b1220;
-    --bg2: #111c33;
-    --panel: rgba(15, 23, 42, 0.78);
-    --panel-strong: rgba(30, 41, 59, 0.94);
-    --text: #e5eefb;
-    --muted: #9fb0c8;
-    --accent: #67e8f9;
-    --accent2: #fbbf24;
-    --good: #4ade80;
-    --line: rgba(148, 163, 184, 0.26);
+    --bg: #ffffff;
+    --panel: #f8fafc;
+    --text: #1f2937;
+    --muted: #64748b;
+    --accent: #2563eb;
+    --accent2: #e0a458;
+    --good: #16a34a;
+    --line: #d7dee8;
   }
 
   section {
-    background:
-      radial-gradient(circle at top right, rgba(103, 232, 249, 0.18), transparent 30%),
-      radial-gradient(circle at bottom left, rgba(251, 191, 36, 0.14), transparent 24%),
-      linear-gradient(135deg, var(--bg), var(--bg2));
+    background: var(--bg);
     color: var(--text);
-    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", sans-serif;
-    letter-spacing: 0.01em;
+    font-family: Arial, "Hiragino Sans", "Yu Gothic", sans-serif;
+    letter-spacing: 0;
   }
 
   h1, h2, h3 {
-    color: #f8fbff;
+    color: var(--text);
     margin-bottom: 0.35em;
   }
 
@@ -40,14 +35,14 @@ style: |
 
   h2 {
     font-size: 1.5em;
-    border-bottom: 2px solid rgba(103, 232, 249, 0.35);
+    border-bottom: 2px solid var(--line);
     padding-bottom: 0.18em;
   }
 
   a {
-    color: #e0f2fe;
+    color: var(--accent);
     font-weight: 700;
-    text-decoration-color: #bae6fd;
+    text-decoration-color: #93c5fd;
     text-decoration-thickness: 0.1em;
     text-underline-offset: 0.18em;
     overflow-wrap: anywhere;
@@ -59,24 +54,23 @@ style: |
   }
 
   code {
-    color: #f8fbff;
-    background: rgba(148, 163, 184, 0.14);
+    color: #111827;
+    background: #e9eef5;
     border-radius: 0.3em;
     padding: 0.06em 0.32em;
   }
 
   pre {
-    background: #020617;
-    border: 1px solid rgba(226, 232, 240, 0.22);
-    border-radius: 16px;
+    background: #f8fafc;
+    border: 1px solid var(--line);
+    border-radius: 8px;
     padding: 0.85em 1em;
-    box-shadow: 0 18px 50px rgba(2, 6, 23, 0.35);
   }
 
   pre code {
     background: transparent;
     padding: 0;
-    color: #f8fafc;
+    color: #111827;
     font-size: 0.78em;
     white-space: pre-wrap;
     overflow-wrap: anywhere;
@@ -116,20 +110,19 @@ style: |
   .card {
     background: var(--panel);
     border: 1px solid var(--line);
-    border-radius: 18px;
+    border-radius: 8px;
     padding: 0.9rem 1rem;
-    box-shadow: 0 18px 40px rgba(2, 6, 23, 0.22);
   }
 
   .tag {
     display: inline-block;
     font-size: 0.68em;
     font-weight: 700;
-    letter-spacing: 0.08em;
+    letter-spacing: 0;
     text-transform: uppercase;
-    color: #082f49;
-    background: linear-gradient(135deg, #7dd3fc, #fbbf24);
-    border-radius: 999px;
+    color: #1d4ed8;
+    background: #e8f0fe;
+    border-radius: 4px;
     padding: 0.28em 0.7em;
     margin-bottom: 0.7em;
   }
@@ -158,30 +151,29 @@ style: |
     border-collapse: separate;
     border-spacing: 0;
     border: 1px solid var(--line);
-    border-radius: 16px;
+    border-radius: 8px;
     overflow: hidden;
     font-size: 0.9em;
     line-height: 1.55;
-    color: #0f172a;
-    background: #f8fafc;
-    box-shadow: 0 16px 34px rgba(2, 6, 23, 0.22);
+    color: var(--text);
+    background: #ffffff;
   }
 
   .table th, .table td {
     border: 0;
-    border-bottom: 1px solid rgba(15, 23, 42, 0.16);
+    border-bottom: 1px solid var(--line);
     padding: 0.68rem 0.78rem;
     vertical-align: top;
   }
 
   .table th + th,
   .table td + td {
-    border-left: 1px solid rgba(15, 23, 42, 0.16);
+    border-left: 1px solid var(--line);
   }
 
   .table th {
-    background: #1e293b;
-    color: #f8fbff;
+    background: #e8eef7;
+    color: var(--text);
     font-weight: 700;
     text-align: left;
   }
@@ -201,15 +193,44 @@ style: |
     color: #0f172a;
     background: rgba(15, 23, 42, 0.08);
   }
+
+  .compact {
+    font-size: 0.78em;
+    line-height: 1.35;
+  }
+
+  .compact th,
+  .compact td {
+    padding: 0.42rem 0.52rem;
+  }
+
+  .tight {
+    font-size: 0.9em;
+    line-height: 1.45;
+  }
+
+  .tight ul,
+  .tight ol {
+    margin-top: 0.2em;
+    margin-bottom: 0.2em;
+  }
 ---
 
 <!-- _class: lead -->
 
 # はじめての HTML と CSS
 
-## 2時間半で、ポートフォリオの土台を作る
+## 目標物の例: [https://0tsu106.github.io/May_class/](https://0tsu106.github.io/May_class/)
 
-<p>初学者向けに、書く・確認する・直す を繰り返しながら進めるスライド</p>
+---
+
+<!-- _class: lead -->
+
+# はじめての HTML と CSS
+
+## 基本を学んで、ポートフォリオ作例を読めるようになる
+
+<p>書く・確認する・少し直す、を繰り返しながら進める勉強会</p>
 
 ---
 
@@ -221,23 +242,22 @@ style: |
 
 <span class="tag">Goal</span>
 
-1. 自分のポートフォリオサイトの下書きを作る
-2. HTML で内容を組み立てる
-3. CSS で見た目を整える
-4. 自分で結果を確認しながら直せるようになる
+1. HTML の基本タグを使える
+2. CSS の基本プロパティを使える
+3. HTML と CSS のつながりを説明できる
+4. 作例ページの構造を読める
 
 </div>
 
 <div class="card">
 
-<span class="tag">What you get</span>
+<span class="tag">Example</span>
 
-- 自己紹介
-- スキル一覧
-- 作品リンク
-- 連絡先
+今日の目標物の例:
 
-この 4 つが入った、公開できる最小ページを作る
+https://0tsu106.github.io/May_class/
+
+このページを「丸暗記する対象」ではなく、HTML/CSS の基本が組み合わさった作例として見ます。
 
 </div>
 
@@ -247,7 +267,7 @@ style: |
 
 ## 2時間半の進め方
 
-<table class="table">
+<table class="table compact">
   <thead>
     <tr>
       <th>時間</th>
@@ -264,22 +284,22 @@ style: |
     <tr>
       <td>0:20 - 0:55</td>
       <td>HTML の基本タグ</td>
-      <td>見出し、段落、リンク、リストを書く</td>
+      <td>見出し、段落、リンク、画像を書く</td>
     </tr>
     <tr>
       <td>0:55 - 1:35</td>
       <td>CSS の基本</td>
-      <td>色、余白、枠線を付ける</td>
+      <td>色、余白、文字、枠線</td>
     </tr>
     <tr>
       <td>1:35 - 2:05</td>
-      <td>ポートフォリオ風に整える</td>
-      <td>カード、ヘッダー、セクションを作る</td>
+      <td>作例ページの部品を作る</td>
+      <td>ヘッダー、カード、セクション</td>
     </tr>
     <tr>
       <td>2:05 - 2:30</td>
       <td>見直しと公開準備</td>
-      <td>結果確認、修正、GitHub への反映</td>
+      <td>確認しながら修正する</td>
     </tr>
   </tbody>
 </table>
@@ -310,15 +330,51 @@ style: |
 
 <div class="card">
 
-### 3. 直しやすくする
+### 3. 仕組みを理解する
 
-意味のあるタグと class を使うと、あとから読み返しやすい
+完成形を写すだけではなく、HTML と CSS がどこでつながっているかを見る
 
 </div>
 
 ---
 
-## まず作るサイトの例
+## 作例ページを観察する
+
+<div class="grid-2">
+
+<div class="card">
+
+### 画面に見える部品
+
+- プロフィール画像
+- 名前と肩書き
+- プロフィール文
+- できることのカード
+- 作品紹介
+- 連絡先
+
+</div>
+
+<div class="card">
+
+### HTML/CSS で見る部品
+
+- `header`
+- `main`
+- `section`
+- `h1` / `h2` / `p`
+- `img`
+- `class`
+
+</div>
+
+</div>
+
+<p class="note">作例: https://0tsu106.github.io/May_class/</p>
+
+---
+
+## まず作るサイトの形
 
 <div class="grid-2">
 
@@ -336,18 +392,17 @@ style: |
 
 <div class="card">
 
-### たとえばこう見える
+### 最初は文字だけでよい
 
 ```text
-------------------------------------------------
-|  山田 太郎                                  |
-|  まずは HTML/CSS を学んでいます              |
-|                                              |
-|  自己紹介                                    |
-|  スキル: HTML / CSS / Git                    |
-|  作品: GitHub, 作品URL                       |
-|  連絡先: X, GitHub, Mail                     |
-------------------------------------------------
+山田 太郎
+Web制作を学んでいます
+
+プロフィール
+HTMLとCSSを練習しています
+
+できること
+HTML / CSS / Git
 ```
 
 </div>
@@ -386,11 +441,13 @@ cd path\to\your\portfolio
 python -m http.server 8000
 ```
 
-```powershell
-Start-Process "http://localhost:8000"
+ブラウザで開く:
+
+```text
+http://localhost:8000
 ```
 
-<p class="note">`python` が使えない場合は、Python を入れるか、VS Code の Live Server でも代用できます。</p>
+<p class="note">`python` が使えない場合は、VS Code の Live Server でも代用できます。</p>
 
 ---
 
@@ -407,11 +464,13 @@ cd /path/to/your/portfolio
 python3 -m http.server 8000
 ```
 
-```bash
-open "http://localhost:8000"
+ブラウザで開く:
+
+```text
+http://localhost:8000
 ```
 
-<p class="note">Mac は `python3` で動くことが多いです。`python` ではなく `python3` を使うのが安全です。</p>
+<p class="note">Mac は `python3` で動くことが多いです。</p>
 
 ---
 
@@ -460,7 +519,7 @@ open "http://localhost:8000"
 <a href="https://github.com/">GitHub</a>
 ```
 
-<p class="note">見出し・段落・リンクをまず書けるようになると、ポートフォリオの骨組みが作れます。</p>
+<p class="note">見出し・段落・リンクをまず書けるようになると、ページの骨組みが作れます。</p>
 
 ---
 
@@ -478,7 +537,7 @@ open "http://localhost:8000"
     <tr>
       <td><code>h1</code> / <code>h2</code></td>
       <td>見出し</td>
-      <td>名前、見出し、セクション名</td>
+      <td>名前、セクション名</td>
     </tr>
     <tr>
       <td><code>p</code></td>
@@ -486,14 +545,88 @@ open "http://localhost:8000"
       <td>自己紹介や説明文</td>
     </tr>
     <tr>
-      <td><code>ul</code> / <code>li</code></td>
-      <td>箇条書き</td>
-      <td>スキル一覧や実績</td>
+      <td><code>img</code></td>
+      <td>画像</td>
+      <td>プロフィール画像、作品画像</td>
     </tr>
     <tr>
       <td><code>a</code></td>
       <td>リンク</td>
       <td>GitHub、作品ページ、連絡先</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## 主要な HTML タグと属性
+
+<p class="note">タグで部品を作り、属性で追加情報を指定します。</p>
+
+<table class="table compact">
+  <thead>
+    <tr>
+      <th>書き方</th>
+      <th>意味</th>
+      <th>使う場面</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>&lt;header&gt;</code></td>
+      <td>ページ上部のまとまり</td>
+      <td>名前、肩書き、画像</td>
+    </tr>
+    <tr>
+      <td><code>&lt;main&gt;</code></td>
+      <td>ページの中心内容</td>
+      <td>プロフィール、作品、連絡先</td>
+    </tr>
+    <tr>
+      <td><code>&lt;section&gt;</code></td>
+      <td>内容の区切り</td>
+      <td>プロフィール欄など</td>
+    </tr>
+    <tr>
+      <td><code>class</code></td>
+      <td>CSS を当てるための名前</td>
+      <td><code>class="card"</code> で名前を付ける</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## 主要な HTML 属性
+
+<table class="table">
+  <thead>
+    <tr>
+      <th>属性</th>
+      <th>使うタグ</th>
+      <th>役割</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>href</code></td>
+      <td><code>&lt;a&gt;</code></td>
+      <td>リンク先 URL を指定する</td>
+    </tr>
+    <tr>
+      <td><code>src</code></td>
+      <td><code>&lt;img&gt;</code></td>
+      <td>表示する画像ファイルの場所を指定する</td>
+    </tr>
+    <tr>
+      <td><code>alt</code></td>
+      <td><code>&lt;img&gt;</code></td>
+      <td>画像の説明を書く</td>
+    </tr>
+    <tr>
+      <td><code>id</code></td>
+      <td>多くのタグ</td>
+      <td>ページ内で1つだけの名前を付ける</td>
     </tr>
   </tbody>
 </table>
@@ -518,6 +651,62 @@ open "http://localhost:8000"
 ```
 
 <p class="note">`head` はページの設定、`body` は画面に出る内容です。</p>
+
+---
+
+## 画像を表示する
+
+```html
+<img src="./image/icon.jpg" alt="プロフィール画像" />
+```
+
+<div class="grid-2">
+
+<div class="card">
+
+### `src`
+
+画像ファイルの場所を書く
+
+</div>
+
+<div class="card">
+
+### `alt`
+
+画像が表示できないときの説明を書く
+
+</div>
+
+</div>
+
+<p class="note">作例ページのプロフィール画像も、この考え方で表示されています。</p>
+
+---
+
+## class の役割
+
+<div class="card">
+
+`class` は、HTML の部品に名前を付けるために使います。
+
+</div>
+
+```html
+<section class="profile">
+  <h2>プロフィール</h2>
+  <p>HTML と CSS を学んでいます。</p>
+</section>
+```
+
+```css
+.profile {
+  background: #ffffff;
+  padding: 24px;
+}
+```
+
+<p class="note">HTML では `class="profile"`、CSS では `.profile` と書きます。</p>
 
 ---
 
@@ -573,27 +762,117 @@ p {
 
 ---
 
-## まず覚えるプロパティ
+## 主要な CSS プロパティ
+
+<table class="table">
+  <thead>
+    <tr>
+      <th>プロパティ</th>
+      <th>役割</th>
+      <th>例</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>color</code></td>
+      <td>文字色を変える</td>
+      <td><code>color: #25313d;</code></td>
+    </tr>
+    <tr>
+      <td><code>background</code></td>
+      <td>背景色を変える</td>
+      <td><code>background: #ffffff;</code></td>
+    </tr>
+    <tr>
+      <td><code>font-size</code></td>
+      <td>文字の大きさを変える</td>
+      <td><code>font-size: 24px;</code></td>
+    </tr>
+    <tr>
+      <td><code>line-height</code></td>
+      <td>行間を調整する</td>
+      <td><code>line-height: 1.7;</code></td>
+    </tr>
+    <tr>
+      <td><code>width</code></td>
+      <td>幅を決める</td>
+      <td><code>width: 90%;</code></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## レイアウトで使う CSS プロパティ
+
+<table class="table">
+  <thead>
+    <tr>
+      <th>プロパティ</th>
+      <th>役割</th>
+      <th>例</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>margin</code></td>
+      <td>外側の余白</td>
+      <td><code>margin: 40px auto;</code></td>
+    </tr>
+    <tr>
+      <td><code>padding</code></td>
+      <td>内側の余白</td>
+      <td><code>padding: 20px;</code></td>
+    </tr>
+    <tr>
+      <td><code>border</code></td>
+      <td>枠線を付ける</td>
+      <td><code>border: 1px solid #ddd;</code></td>
+    </tr>
+    <tr>
+      <td><code>border-radius</code></td>
+      <td>角を丸くする</td>
+      <td><code>border-radius: 8px;</code></td>
+    </tr>
+    <tr>
+      <td><code>display</code></td>
+      <td>並べ方を変える</td>
+      <td><code>display: flex;</code></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## margin と padding
 
 <div class="grid-2">
 
 <div class="card">
 
-- `color`
-- `background`
-- `font-size`
-- `margin`
-- `padding`
+### `margin`
+
+箱の外側の余白
+
+```css
+.box {
+  margin-bottom: 24px;
+}
+```
 
 </div>
 
 <div class="card">
 
-- `border`
-- `border-radius`
-- `display`
-- `width`
-- `text-align`
+### `padding`
+
+箱の内側の余白
+
+```css
+.box {
+  padding: 24px;
+}
+```
 
 </div>
 
@@ -675,31 +954,31 @@ p {
 
 ---
 
-## ポートフォリオの部品
+## 作例ページの部品
 
 <div class="grid-3">
 
 <div class="card">
 
-### Hero
+### Header
 
-名前、肩書き、一言
-
-</div>
-
-<div class="card">
-
-### About
-
-自己紹介、できること
+画像、名前、肩書き
 
 </div>
 
 <div class="card">
 
-### Works
+### Profile
 
-作品、GitHub、リンク
+自己紹介、出身地、好きなこと
+
+</div>
+
+<div class="card">
+
+### Cards
+
+できることを3つ並べる
 
 </div>
 
@@ -707,11 +986,114 @@ p {
 
 <div class="card" style="margin-top: 0.9rem;">
 
-### Contact
+### Works / Contact
 
-連絡先、SNS、メール
+作品紹介、連絡先
 
 </div>
+
+---
+
+## header を作る
+
+```html
+<header class="site-header">
+  <img src="./image/icon.jpg" alt="プロフィール画像" />
+  <div>
+    <p>Portfolio</p>
+    <h1>山田 太郎</h1>
+    <p>Web 制作を学んでいます</p>
+  </div>
+</header>
+```
+
+<p class="note">まずはシンプルに書きます。細かい見た目は CSS で整えます。</p>
+
+---
+
+## header を整える
+
+```css
+.site-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 48px 10%;
+  color: #ffffff;
+  background: #2f6f73;
+}
+
+.site-header img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+```
+
+<p class="note">作例ページのヘッダーも、横並び・余白・背景色の組み合わせでできています。</p>
+
+---
+
+## section を作る
+
+```html
+<main>
+  <section class="section">
+    <h2>プロフィール</h2>
+    <div class="box">
+      <p>HTML と CSS を勉強しています。</p>
+      <p>好きなこと：デザインを見ること</p>
+    </div>
+  </section>
+</main>
+```
+
+<p class="note">`section` はページ内のまとまり、`h2` はそのまとまりの見出しです。</p>
+
+---
+
+## section を整える
+
+```css
+main {
+  width: min(900px, 90%);
+  margin: 40px auto;
+}
+
+.section {
+  margin-bottom: 32px;
+}
+
+.box {
+  padding: 20px;
+  border: 2px dashed #9aa7b2;
+  border-radius: 8px;
+  background: #ffffff;
+}
+```
+
+---
+
+## 横並びを作る
+
+```html
+<div class="card-list">
+  <div class="card">HTML</div>
+  <div class="card">CSS</div>
+  <div class="card">GitHub</div>
+</div>
+```
+
+```css
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+```
+
+<p class="note">`display: grid` は、カードをきれいに並べたいときに便利です。</p>
 
 ---
 
@@ -731,7 +1113,7 @@ p {
 
 ### 2. 中身を入れる
 
-見出し、説明、リスト、リンクを追加する
+見出し、説明、画像、リンクを追加する
 
 </div>
 
@@ -753,32 +1135,33 @@ p {
 
 ```text
 ┌──────────────────────────────────────────────┐
-│  山田 太郎                                  │
-│  Web 制作を学んでいます                    │
+│  画像  山田 太郎                            │
+│        Web制作を学んでいます                │
 ├──────────────────────────────────────────────┤
-│  About                                       │
+│  プロフィール                               │
 │  HTML と CSS を使って...                    │
 ├──────────────────────────────────────────────┤
-│  Works                                       │
-│  ・作品 1                                    │
-│  ・作品 2                                    │
+│  できること                                 │
+│  HTML / CSS / GitHub                        │
 ├──────────────────────────────────────────────┤
-│  Contact                                     │
-│  GitHub / X / Mail                           │
+│  作品 / 連絡先                              │
 └──────────────────────────────────────────────┘
 ```
 
 </div>
 
-<p class="note">最初はこのくらいのシンプルさで十分です。完成度より、公開できることを優先します。</p>
+<p class="note">目標物の例を参考にしながら、まずは基本のタグとプロパティで作ります。</p>
 
 ---
 
 ## つまずきやすい点
 
+<div class="grid-2 tight">
+
 <div class="card">
 
 - タグを閉じ忘れる
+- `<img>` の `src` を間違える
 - `<a>` の `href` を書き忘れる
 - class に `.` を付け忘れる
 - `margin` と `padding` を混同する
@@ -796,6 +1179,8 @@ p {
 
 </div>
 
+</div>
+
 ---
 
 ## 公開までの流れ
@@ -805,9 +1190,9 @@ p {
 <div class="card">
 
 1. `index.html` を作る
-2. ローカルで表示する
-3. 見た目を整える
-4. GitHub に上げる
+2. `style.css` を作る
+3. ローカルで表示する
+4. 見た目を整える
 5. GitHub Pages で公開する
 
 </div>
@@ -833,7 +1218,8 @@ p {
 ### HTML
 
 - 内容の意味を作る
-- 見出し、段落、リンク、リストを組み立てる
+- 見出し、段落、画像、リンクを組み立てる
+- `class` で CSS とつなげる
 
 </div>
 
@@ -843,21 +1229,22 @@ p {
 
 - 見た目を整える
 - 色、余白、配置、文字を調整する
+- 少しずつ変えて確認する
 
 </div>
 
 </div>
 
-<p class="note">ポートフォリオ作りは「HTML で骨組みを作って、CSS で整える」の繰り返しです。</p>
+<p class="note">HTML/CSS は「骨組みを作って、見た目を整える」の繰り返しです。</p>
 
 ---
 
 ## 次の一歩
 
 1. 自分の名前と自己紹介文に書き換える
-2. スキルを 3 つ書く
-3. 作品リンクを 1 つ入れる
-4. Windows / Mac のコマンドでローカル表示を確認する
-5. GitHub Pages で公開する
+2. プロフィール画像を入れる
+3. スキルを 3 つ書く
+4. 作品リンクを 1 つ入れる
+5. 作例ページと見比べて、どの CSS が効いているか確認する
 
-<p class="note">このスライドは、そのまま練習用の進行表として使えます。</p>
+<p class="note">作例: https://0tsu106.github.io/May_class/</p>
