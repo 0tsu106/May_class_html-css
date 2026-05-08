@@ -1,0 +1,27 @@
+name: Deploy Marp Slide
+
+on:
+  push:
+    branches: [main] # または master
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+
+      # Marp CLIを使ってMarkdownをHTMLに変換
+      - name: Marp Build
+        uses: marp-team/marp-cli@v2
+        with:
+          input: slide.md # あなたのファイル名に合わせる
+          output: index.html
+          html: true # HTML形式で出力
+
+      # GitHub Pagesにデプロイ
+      - name: Deploy to GitHub Pages
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          branch: gh-pages
+          folder: .
+          single-commit: true
