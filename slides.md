@@ -3,45 +3,45 @@ marp: true
 theme: base
 paginate: true
 size: 16:9
-title: HTML と CSS の基礎
-description: Marpで作る、手を動かしながら学べるHTML/CSS入門スライド
+title: はじめての HTML と CSS
+description: 2時間半でポートフォリオの土台を作る初心者向け Marp スライド
 style: |
   :root {
-    --bg: #0f172a;
-    --bg-soft: #111c38;
-    --panel: rgba(15, 23, 42, 0.72);
-    --panel-strong: rgba(30, 41, 59, 0.92);
-    --text: #e2e8f0;
-    --muted: #94a3b8;
-    --accent: #38bdf8;
-    --accent-2: #f59e0b;
-    --good: #22c55e;
-    --line: rgba(148, 163, 184, 0.28);
+    --bg: #0b1220;
+    --bg2: #111c33;
+    --panel: rgba(15, 23, 42, 0.78);
+    --panel-strong: rgba(30, 41, 59, 0.94);
+    --text: #e5eefb;
+    --muted: #9fb0c8;
+    --accent: #67e8f9;
+    --accent2: #fbbf24;
+    --good: #4ade80;
+    --line: rgba(148, 163, 184, 0.26);
   }
 
   section {
     background:
-      radial-gradient(circle at top right, rgba(56, 189, 248, 0.20), transparent 28%),
-      radial-gradient(circle at bottom left, rgba(245, 158, 11, 0.16), transparent 24%),
-      linear-gradient(135deg, var(--bg), var(--bg-soft));
+      radial-gradient(circle at top right, rgba(103, 232, 249, 0.18), transparent 30%),
+      radial-gradient(circle at bottom left, rgba(251, 191, 36, 0.14), transparent 24%),
+      linear-gradient(135deg, var(--bg), var(--bg2));
     color: var(--text);
     font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", sans-serif;
     letter-spacing: 0.01em;
   }
 
   h1, h2, h3 {
-    color: #f8fafc;
+    color: #f8fbff;
     margin-bottom: 0.35em;
   }
 
   h1 {
-    font-size: 2.2em;
+    font-size: 2.35em;
   }
 
   h2 {
-    font-size: 1.45em;
-    border-bottom: 2px solid rgba(56, 189, 248, 0.42);
-    padding-bottom: 0.15em;
+    font-size: 1.5em;
+    border-bottom: 2px solid rgba(103, 232, 249, 0.35);
+    padding-bottom: 0.18em;
   }
 
   a {
@@ -53,8 +53,8 @@ style: |
   }
 
   code {
-    color: #f8fafc;
-    background: rgba(148, 163, 184, 0.16);
+    color: #f8fbff;
+    background: rgba(148, 163, 184, 0.14);
     border-radius: 0.3em;
     padding: 0.06em 0.32em;
   }
@@ -81,7 +81,7 @@ style: |
   }
 
   .lead h1 {
-    font-size: 2.7em;
+    font-size: 2.8em;
     margin-bottom: 0.2em;
   }
 
@@ -94,6 +94,13 @@ style: |
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1rem;
+    align-items: start;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.9rem;
     align-items: start;
   }
 
@@ -124,7 +131,7 @@ style: |
   }
 
   .exercise {
-    border-left: 5px solid var(--accent-2);
+    border-left: 5px solid var(--accent2);
     padding-left: 0.8rem;
   }
 
@@ -150,180 +157,242 @@ style: |
   }
 
   .table th {
-    background: rgba(56, 189, 248, 0.14);
+    background: rgba(103, 232, 249, 0.12);
   }
 ---
 
 <!-- _class: lead -->
-# HTML と CSS の基礎
-## Marpで学ぶ、見て・書いて・直せる入門
+# はじめての HTML と CSS
+## 2時間半で、ポートフォリオの土台を作る
 
-<p>構造をつくる HTML と、見た目を整える CSS を、手を動かしながら理解する</p>
+<p>初学者向けに、書く・確認する・直す を繰り返しながら進めるスライド</p>
 
 ---
 
-## 学習の流れ
+## 今日のゴール
 
 <div class="grid-2">
 
 <div class="card">
 
-### 1. まずHTML
+<span class="tag">Goal</span>
 
-画面に置きたい内容を、意味のあるタグで並べる
-
-</div>
-
-<div class="card">
-
-### 2. 次にCSS
-
-その内容に色や余白をつけて、読みやすく整える
-
-</div>
+1. 自分のポートフォリオサイトの下書きを作る
+2. HTML で内容を組み立てる
+3. CSS で見た目を整える
+4. 自分で結果を確認しながら直せるようになる
 
 </div>
 
 <div class="card">
 
-### 3. 最後に少しずつ直す
+<span class="tag">What you get</span>
 
-1回で完成させず、1つずつ変更して見た目の変化を確認する
+- 自己紹介
+- スキル一覧
+- 作品リンク
+- 連絡先
+
+この 4 つが入った、公開できる最小ページを作る
+
+</div>
 
 </div>
 
 ---
 
-## きょうのゴール
+## 2時間半の進め方
+
+<table class="table">
+  <thead>
+    <tr>
+      <th>時間</th>
+      <th>内容</th>
+      <th>できるようになること</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00 - 0:20</td>
+      <td>環境確認とファイル作成</td>
+      <td>HTML をブラウザで開ける</td>
+    </tr>
+    <tr>
+      <td>0:20 - 0:55</td>
+      <td>HTML の基本タグ</td>
+      <td>見出し、段落、リンク、リストを書く</td>
+    </tr>
+    <tr>
+      <td>0:55 - 1:35</td>
+      <td>CSS の基本</td>
+      <td>色、余白、枠線を付ける</td>
+    </tr>
+    <tr>
+      <td>1:35 - 2:05</td>
+      <td>ポートフォリオ風に整える</td>
+      <td>カード、ヘッダー、セクションを作る</td>
+    </tr>
+    <tr>
+      <td>2:05 - 2:30</td>
+      <td>見直しと公開準備</td>
+      <td>結果確認、修正、GitHub への反映</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## この講座で大事にすること
 
 <div class="grid-2">
 
 <div class="card">
 
-<span class="tag">HTML</span>
+### 1. 小さく書く
 
-1. 文章を意味のある部品に分けられる
-2. 見出し、段落、リンク、リストを書ける
-3. `div` と `span` の役割を説明できる
+1回で完成させず、1要素ずつ書く
 
 </div>
 
 <div class="card">
 
-<span class="tag">CSS</span>
+### 2. すぐ確認する
 
-1. セレクタとプロパティの関係が分かる
-2. 色、余白、配置を変えられる
-3. 1つの HTML に複数の見た目を当てられる
+書いたらブラウザで見て、変化を確認する
 
 </div>
+
+</div>
+
+<div class="card">
+
+### 3. 直しやすくする
+
+意味のあるタグと class を使うと、あとから読み返しやすい
 
 </div>
 
 ---
 
-## まず全体像
+## まず作るサイトの例
 
 <div class="grid-2">
 
 <div class="card">
 
-```html
-<h1>自己紹介</h1>
-<p>こんにちは。HTMLを学んでいます。</p>
-<a href="https://example.com">サイトを見る</a>
-```
+### ページ構成
+
+- 上部に名前と肩書き
+- 自己紹介
+- できること
+- 作ったもの
+- 連絡先
 
 </div>
 
 <div class="card">
 
-```css
-h1 {
-  color: #2563eb;
-}
+### たとえばこう見える
 
-p {
-  line-height: 1.8;
-}
+```text
+------------------------------------------------
+|  山田 太郎                                  |
+|  まずは HTML/CSS を学んでいます              |
+|                                              |
+|  自己紹介                                    |
+|  スキル: HTML / CSS / Git                    |
+|  作品: GitHub, 作品URL                       |
+|  連絡先: X, GitHub, Mail                     |
+------------------------------------------------
 ```
 
 </div>
 
 </div>
 
-<p class="note">HTML は「何があるか」、CSS は「どう見せるか」を担当します。</p>
-
 ---
 
-## HTML と CSS の関係
+## 環境確認
 
 <div class="card">
 
-HTML は「素材」、CSS は「料理の見た目」に近いです。
+初学者は「コードを書けること」より「書いた結果を見られること」が先です。
 
-- HTML がないと、何を表示するか分からない
-- CSS がないと、意味はあるが見た目は素朴になる
+1. VS Code を開く
+2. `index.html` を作る
+3. ブラウザで開く
+4. 変更して、すぐ見直す
 
 </div>
 
-```html
-<p class="message">こんにちは</p>
-```
-
-```css
-.message {
-  color: #2563eb;
-  font-weight: bold;
-}
-```
+<p class="note">この流れができると、HTML/CSS の学習速度がかなり上がります。</p>
 
 ---
 
-## HTML とは
+## Windows での起動コマンド
 
 <div class="card">
 
-- HTML は **ページの構造** を書くための言語
-- タグで要素を囲んで意味をつける
-- ブラウザは HTML を読んで画面を組み立てる
+PowerShell で、作業フォルダに移動してローカルサーバーを起動します。
 
 </div>
 
-<div class="card small">
+```powershell
+cd path\to\your\portfolio
+python -m http.server 8000
+```
 
-### 代表的なタグ
+```powershell
+Start-Process "http://localhost:8000"
+```
 
-- `<h1>` 見出し
-- `<p>` 段落
-- `<a>` リンク
-- `<ul>` / `<li>` 箇条書き
-- `<img>` 画像
-
-</div>
+<p class="note">`python` が使えない場合は、Python を入れるか、VS Code の Live Server でも代用できます。</p>
 
 ---
 
-## タグの中身を変えるもの
+## Mac での起動コマンド
 
-タグには、見た目ではなく「追加情報」を持たせることがあります。これを **属性** と呼びます。
+<div class="card">
 
-```html
-<a href="https://example.com" target="_blank">サイトを見る</a>
+Terminal で、作業フォルダに移動してローカルサーバーを起動します。
+
+</div>
+
+```bash
+cd /path/to/your/portfolio
+python3 -m http.server 8000
 ```
+
+```bash
+open "http://localhost:8000"
+```
+
+<p class="note">Mac は `python3` で動くことが多いです。`python` ではなく `python3` を使うのが安全です。</p>
+
+---
+
+## どうやって結果を確認するか
 
 <div class="grid-2">
 
 <div class="card">
 
-- `href` はリンク先
-- `target="_blank"` は別タブで開く指定
+### 見る場所
+
+- ブラウザ
+- VS Code のエディタ
+- 必要ならブラウザの開発者ツール
 
 </div>
 
 <div class="card">
 
-属性は `タグ名 属性名="値"` の形で書く
+### 見る順番
+
+1. 文字は出たか
+2. 改行や余白はどうか
+3. 色は見やすいか
+4. 1つ変えたら、1つ確認する
 
 </div>
 
@@ -331,212 +400,107 @@ HTML は「素材」、CSS は「料理の見た目」に近いです。
 
 ---
 
-## HTML の基本形
+## HTML の役割
+
+<div class="card">
+
+- HTML は「何があるか」を書く
+- 文章の意味を分ける
+- 見た目より、内容の順番を先に決める
+
+</div>
 
 ```html
-<!doctype html>
-<html lang="ja">
-  <head>
-    <meta charset="utf-8">
-    <title>はじめてのページ</title>
-  </head>
-  <body>
-    <h1>こんにちは</h1>
-    <p>これは HTML のページです。</p>
-  </body>
-</html>
+<h1>山田 太郎</h1>
+<p>Web 制作を勉強しています。</p>
+<a href="https://github.com/">GitHub</a>
 ```
 
-<p class="note">`head` はページ情報、`body` は画面に表示する内容です。</p>
+<p class="note">見出し・段落・リンクをまず書けるようになると、ポートフォリオの骨組みが作れます。</p>
 
 ---
 
-## ブロック要素とインライン要素
-
-<div class="grid-2">
-
-<div class="card">
-
-### ブロック要素
-
-```html
-<div>
-<p>
-<section>
-```
-
-横幅いっぱいに広がり、前後で改行されやすい
-
-</div>
-
-<div class="card">
-
-### インライン要素
-
-```html
-<span>
-<a>
-<strong>
-```
-
-文章の流れの中に入る。文字の一部だけを装飾しやすい
-
-</div>
-
-</div>
-
----
-
-## タグの考え方
-
-<div class="grid-2">
-
-<div class="card">
-
-**開始タグ**
-
-```html
-<p>
-```
-
-**終了タグ**
-
-```html
-</p>
-```
-
-</div>
-
-<div class="card">
-
-**要素**
-
-```html
-<p>こんにちは</p>
-```
-
-タグで囲まれた中身全体を要素として扱う
-
-</div>
-
-</div>
-
----
-
-## よく使う構造タグ
+## よく使うタグ
 
 <table class="table">
   <thead>
     <tr>
       <th>タグ</th>
       <th>役割</th>
-      <th>使いどころ</th>
+      <th>ポートフォリオでの使い方</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><code>div</code></td>
-      <td>意味を持たない箱</td>
-      <td>まとまりを作るとき</td>
+      <td><code>h1</code> / <code>h2</code></td>
+      <td>見出し</td>
+      <td>名前、見出し、セクション名</td>
     </tr>
     <tr>
-      <td><code>span</code></td>
-      <td>意味を持たない行内の箱</td>
-      <td>文章の一部だけを囲むとき</td>
+      <td><code>p</code></td>
+      <td>段落</td>
+      <td>自己紹介や説明文</td>
     </tr>
     <tr>
-      <td><code>section</code></td>
-      <td>意味のある区切り</td>
-      <td>章や話題ごとのまとまり</td>
+      <td><code>ul</code> / <code>li</code></td>
+      <td>箇条書き</td>
+      <td>スキル一覧や実績</td>
+    </tr>
+    <tr>
+      <td><code>a</code></td>
+      <td>リンク</td>
+      <td>GitHub、作品ページ、連絡先</td>
     </tr>
   </tbody>
 </table>
 
-<p class="note">まずは「意味のあるタグを優先し、足りないときに `div` / `span` を使う」と覚えると整理しやすいです。</p>
-
 ---
 
-## HTML を書くときの順番
-
-<div class="card">
-
-1. まず見出しを書く
-2. 次に文章やリストで中身を整理する
-3. 最後に必要なら `div` でまとめる
-
-</div>
-
-<div class="card">
-
-見た目を気にしすぎず、「文章の意味が伝わるか」を先に確認する
-
-</div>
-
----
-
-## ここで練習 1
-
-<div class="exercise card">
-
-次の文章を HTML にしてみてください。
-
-1. 見出し「好きなもの」
-2. 段落「ラーメンとコーヒーが好きです」
-3. リンク「GitHub を見る」
-
-ヒント: `h1`、`p`、`a` を使う
-
-</div>
+## HTML の最小構成
 
 ```html
-<!-- ここに書いてみる -->
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Portfolio</title>
+  </head>
+  <body>
+    <h1>山田 太郎</h1>
+    <p>Web 制作を学んでいます。</p>
+  </body>
+</html>
+```
+
+<p class="note">`head` はページの設定、`body` は画面に出る内容です。</p>
+
+---
+
+## CSS の役割
+
+<div class="card">
+
+- CSS は「どう見せるか」を書く
+- 色、余白、サイズ、配置を決める
+- HTML と分けると、変更がしやすい
+
+</div>
+
+```css
+h1 {
+  color: #2563eb;
+  margin-bottom: 12px;
+}
 ```
 
 ---
 
-## 練習 1 の解答例
+## CSS の書き方
 
-```html
-<h1>好きなもの</h1>
-<p>ラーメンとコーヒーが好きです</p>
-<a href="https://github.com">GitHub を見る</a>
-```
-
-<p class="note">`href` はリンク先の URL を入れる属性です。</p>
-
----
-
-## CSS を書くときの順番
+<div class="grid-2">
 
 <div class="card">
-
-1. まず文字色や背景色をつける
-2. 次に余白を整える
-3. 最後に配置や大きさを調整する
-
-</div>
-
-<div class="card">
-
-小さな変更を積み重ねると、どの指定が効いたか追いやすくなります。
-
-</div>
-
----
-
-## CSS とは
-
-<div class="card">
-
-- CSS は **見た目** を指定する言語
-- 色、文字サイズ、余白、配置を調整する
-- HTML の構造と分けて書ける
-
-</div>
-
-<div class="card small">
-
-### 1行の考え方
 
 ```css
 selector {
@@ -546,115 +510,46 @@ selector {
 
 </div>
 
----
-
-## CSS の上書き
-
-同じ要素に複数の CSS が当たると、あとから書かれたものが効くことがあります。
-
-```css
-p {
-  color: blue;
-}
-
-p {
-  color: red;
-}
-```
-
 <div class="card">
 
-この場合、`p` の文字色は赤になる
+- `selector` は対象
+- `property` は設定項目
+- `value` は値
 
 </div>
 
----
-
-## CSS の基本構文
+</div>
 
 ```css
 p {
-  color: #1d4ed8;
-  font-size: 18px;
+  color: #334155;
   line-height: 1.8;
 }
 ```
 
-<div class="grid-2">
-
-<div class="card">
-
-- `p` がセレクタ
-- `{}` の中に指定を書く
-- `color` がプロパティ
-- `#1d4ed8` が値
-
-</div>
-
-<div class="card">
-
-CSS は「どの要素に」「何を」「どの値で」を指定する
-
-</div>
-
-</div>
-
 ---
 
-## セレクタの種類
-
-<table class="table">
-  <thead>
-    <tr>
-      <th>種類</th>
-      <th>例</th>
-      <th>意味</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>要素セレクタ</td>
-      <td><code>p</code></td>
-      <td>すべての `p` に適用</td>
-    </tr>
-    <tr>
-      <td>クラスセレクタ</td>
-      <td><code>.card</code></td>
-      <td>class="card" の要素に適用</td>
-    </tr>
-    <tr>
-      <td>IDセレクタ</td>
-      <td><code>#main</code></td>
-      <td>id="main" の要素に適用</td>
-    </tr>
-  </tbody>
-</table>
-
-<p class="note">迷ったらまずはクラスセレクタを使うと、再利用しやすくなります。</p>
-
----
-
-## class を付ける理由
-
-```html
-<article class="profile">
-  <h1>山田 太郎</h1>
-  <p>フロントエンドを勉強しています。</p>
-</article>
-```
+## まず覚えるプロパティ
 
 <div class="grid-2">
 
 <div class="card">
 
-- 同じ種類の部品に同じ見た目を当てやすい
-- 名前を付けると、あとで読み返しやすい
+- `color`
+- `background`
+- `font-size`
+- `margin`
+- `padding`
 
 </div>
 
 <div class="card">
 
-`class` は「この要素は何のための部品か」を示すラベル
+- `border`
+- `border-radius`
+- `display`
+- `width`
+- `text-align`
 
 </div>
 
@@ -662,81 +557,43 @@ CSS は「どの要素に」「何を」「どの値で」を指定する
 
 ---
 
-## よく使うプロパティ
-
-<div class="grid-2">
-
-<div class="card">
-
-- `color`: 文字色
-- `background`: 背景色
-- `font-size`: 文字サイズ
-- `margin`: 外側の余白
-- `padding`: 内側の余白
-
-</div>
-
-<div class="card">
-
-- `border`: 枠線
-- `display`: 表示方法
-- `width` / `height`: 大きさ
-- `text-align`: 文字の揃え方
-- `line-height`: 行間
-
-</div>
-
-</div>
-
----
-
-## ボックスモデル
-
-```text
-外側: margin
-┌────────────────────┐
-│  枠線: border       │
-│  ┌──────────────┐  │
-│  │ 内側: padding │  │
-│  │  内容: content│  │
-│  └──────────────┘  │
-└────────────────────┘
-```
-
-<p class="note">見た目の調整は、まず `padding` と `margin` を触ると変化を理解しやすいです。</p>
-
----
-
-## ライブコーディングの手順
-
-<div class="card">
-
-1. HTML を書く
-2. ブラウザで表示する
-3. CSS を 1 つ足す
-4. 変化を確認する
-5. 必要なら戻す
-
-</div>
-
-<div class="card">
-
-この繰り返しが、HTML/CSS を身につけるいちばん確実な方法です。
-
-</div>
-
----
-
-## ここで練習 2
+## 練習 1
 
 <div class="exercise card">
 
-次の HTML に CSS を足して、見やすいカードにしてください。
+次の内容を HTML で書いてください。
 
-1. 背景色を薄い青にする
-2. 角を少し丸める
-3. 内側の余白を増やす
-4. 見出しを青色にする
+1. 見出し「自己紹介」
+2. 段落「Web 制作を勉強しています」
+3. リンク「GitHub を見る」
+
+書けたらブラウザで表示して、文字が出るか確認する
+
+</div>
+
+```html
+<!-- ここに書く -->
+```
+
+---
+
+## 練習 1 の解答例
+
+```html
+<h1>自己紹介</h1>
+<p>Web 制作を勉強しています</p>
+<a href="https://github.com/">GitHub を見る</a>
+```
+
+<p class="note">まずは「正しいタグを使う」ことを優先します。見た目は後で整えます。</p>
+
+---
+
+## 練習 2
+
+<div class="exercise card">
+
+この HTML を、カードっぽく見えるように CSS で整えてください。
 
 </div>
 
@@ -746,6 +603,13 @@ CSS は「どの要素に」「何を」「どの値で」を指定する
   <p>フロントエンドを勉強しています。</p>
 </article>
 ```
+
+必要な変更:
+
+1. 背景色
+2. 内側の余白
+3. 角丸
+4. 見出しの色
 
 ---
 
@@ -754,8 +618,8 @@ CSS は「どの要素に」「何を」「どの値で」を指定する
 ```css
 .profile {
   background: #eff6ff;
-  border-radius: 16px;
   padding: 24px;
+  border-radius: 16px;
 }
 
 .profile h1 {
@@ -767,68 +631,114 @@ CSS は「どの要素に」「何を」「どの値で」を指定する
 
 ---
 
-## さらに一歩
+## ポートフォリオの部品
+
+<div class="grid-3">
+
+<div class="card">
+
+### Hero
+
+名前、肩書き、一言
+
+</div>
+
+<div class="card">
+
+### About
+
+自己紹介、できること
+
+</div>
+
+<div class="card">
+
+### Works
+
+作品、GitHub、リンク
+
+</div>
+
+</div>
+
+<div class="card" style="margin-top: 0.9rem;">
+
+### Contact
+
+連絡先、SNS、メール
+
+</div>
+
+---
+
+## 完成イメージの作り方
 
 <div class="grid-2">
 
 <div class="card">
 
-### 変えてみるもの
+### 1. まず箱を作る
 
-- 文字色
-- 背景色
-- 余白
-- 枠線
+`header` / `main` / `section` / `article` を置く
 
 </div>
 
 <div class="card">
 
-### 見るポイント
+### 2. 中身を入れる
 
-- 読みやすくなったか
-- まとまりが伝わるか
-- 余白が詰まりすぎていないか
+見出し、説明、リスト、リンクを追加する
 
 </div>
 
 </div>
 
----
+<div class="card">
 
-## HTML と CSS をつなげる
+### 3. 見た目を整える
 
-```html
-<section class="card">
-  <h2>お知らせ</h2>
-  <p>今週の勉強会は木曜日です。</p>
-</section>
-```
-
-```css
-.card {
-  background: white;
-  padding: 20px;
-  border-radius: 12px;
-}
-```
-
-<div class="card small">
-
-HTML で「お知らせというまとまり」を作り、CSS で「カードらしく見せる」
+背景色、余白、角丸、幅を少しずつ付ける
 
 </div>
 
 ---
 
-## よくあるつまずき
+## ここでのゴール例
+
+<div class="card">
+
+```text
+┌──────────────────────────────────────────────┐
+│  山田 太郎                                  │
+│  Web 制作を学んでいます                    │
+├──────────────────────────────────────────────┤
+│  About                                       │
+│  HTML と CSS を使って...                    │
+├──────────────────────────────────────────────┤
+│  Works                                       │
+│  ・作品 1                                    │
+│  ・作品 2                                    │
+├──────────────────────────────────────────────┤
+│  Contact                                     │
+│  GitHub / X / Mail                           │
+└──────────────────────────────────────────────┘
+```
+
+</div>
+
+<p class="note">最初はこのくらいのシンプルさで十分です。完成度より、公開できることを優先します。</p>
+
+---
+
+## つまずきやすい点
 
 <div class="card">
 
 - タグを閉じ忘れる
-- `.` をつけ忘れて class を要素セレクタとして書く
+- `<a>` の `href` を書き忘れる
+- class に `.` を付け忘れる
 - `margin` と `padding` を混同する
-- 1つの要素に CSS を当てすぎて、何が効いているか分からなくなる
+- 一度にたくさん直して、どれが効いたか分からなくなる
 
 </div>
 
@@ -836,40 +746,37 @@ HTML で「お知らせというまとまり」を作り、CSS で「カード�
 
 ### 対策
 
-- 1回に1つだけ書き換える
-- ブラウザで結果を見る
-- セレクタを短く保つ
+1. 1回に 1 つだけ変える
+2. 保存したらブラウザで確認する
+3. わからないところは、HTML と CSS を分けて見る
 
 </div>
 
 ---
 
-## 実践ミニ課題
+## 公開までの流れ
 
-<div class="exercise card">
+<div class="grid-2">
 
-次の条件を満たす自己紹介カードを作ってください。
+<div class="card">
 
-1. 名前
-2. 一言コメント
-3. 好きな技術を3つのリストで表示
-4. カード全体に余白と枠線をつける
-
-できたら色を 1 つだけ変えて、印象の変化も確認する
+1. `index.html` を作る
+2. ローカルで表示する
+3. 見た目を整える
+4. GitHub に上げる
+5. GitHub Pages で公開する
 
 </div>
 
-```html
-<article class="bio">
-  <h1>...</h1>
-  <p>...</p>
-  <ul>
-    <li>...</li>
-    <li>...</li>
-    <li>...</li>
-  </ul>
-</article>
-```
+<div class="card">
+
+### ここで大事
+
+公開前に、必ず自分の PC で見た目を確認する
+
+</div>
+
+</div>
 
 ---
 
@@ -881,7 +788,7 @@ HTML で「お知らせというまとまり」を作り、CSS で「カード�
 
 ### HTML
 
-- 内容の意味を決める
+- 内容の意味を作る
 - 見出し、段落、リンク、リストを組み立てる
 
 </div>
@@ -890,21 +797,23 @@ HTML で「お知らせというまとまり」を作り、CSS で「カード�
 
 ### CSS
 
-- 見た目を決める
+- 見た目を整える
 - 色、余白、配置、文字を調整する
 
 </div>
 
 </div>
 
-<p class="note">最初は「意味のあるHTMLを作る」→「必要な見た目をCSSで足す」の順で進めると崩れにくいです。</p>
+<p class="note">ポートフォリオ作りは「HTML で骨組みを作って、CSS で整える」の繰り返しです。</p>
 
 ---
 
 ## 次の一歩
 
-1. このスライドの練習問題をそのままコードエディタで打つ
-2. `<div>` だけで書いたものを、`section` や `article` に置き換える
-3. CSS を 1 プロパティずつ変えて差分を観察する
+1. 自分の名前と自己紹介文に書き換える
+2. スキルを 3 つ書く
+3. 作品リンクを 1 つ入れる
+4. Windows / Mac のコマンドでローカル表示を確認する
+5. GitHub Pages で公開する
 
-<p class="note">Marp では、この Markdown をそのままスライドとして配布できます。</p>
+<p class="note">このスライドは、そのまま練習用の進行表として使えます。</p>
