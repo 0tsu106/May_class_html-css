@@ -45,7 +45,13 @@ style: |
   }
 
   a {
-    color: #7dd3fc;
+    color: #e0f2fe;
+    font-weight: 700;
+    text-decoration-color: #bae6fd;
+    text-decoration-thickness: 0.1em;
+    text-underline-offset: 0.18em;
+    overflow-wrap: anywhere;
+    word-break: break-word;
   }
 
   code, pre {
@@ -60,8 +66,8 @@ style: |
   }
 
   pre {
-    background: var(--panel-strong);
-    border: 1px solid var(--line);
+    background: #020617;
+    border: 1px solid rgba(226, 232, 240, 0.22);
     border-radius: 16px;
     padding: 0.85em 1em;
     box-shadow: 0 18px 50px rgba(2, 6, 23, 0.35);
@@ -70,8 +76,11 @@ style: |
   pre code {
     background: transparent;
     padding: 0;
-    color: #e2e8f0;
+    color: #f8fafc;
     font-size: 0.78em;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: break-word;
   }
 
   .lead {
@@ -146,23 +155,58 @@ style: |
 
   .table {
     width: 100%;
-    border-collapse: collapse;
-    font-size: 0.93em;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+    font-size: 0.9em;
+    line-height: 1.55;
+    color: #0f172a;
+    background: #f8fafc;
+    box-shadow: 0 16px 34px rgba(2, 6, 23, 0.22);
   }
 
   .table th, .table td {
-    border: 1px solid var(--line);
-    padding: 0.55rem 0.6rem;
+    border: 0;
+    border-bottom: 1px solid rgba(15, 23, 42, 0.16);
+    padding: 0.68rem 0.78rem;
     vertical-align: top;
   }
 
+  .table th + th,
+  .table td + td {
+    border-left: 1px solid rgba(15, 23, 42, 0.16);
+  }
+
   .table th {
-    background: rgba(103, 232, 249, 0.12);
+    background: #1e293b;
+    color: #f8fbff;
+    font-weight: 700;
+    text-align: left;
+  }
+
+  .table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+
+  .table th:first-child,
+  .table td:first-child {
+    font-weight: 600;
+    white-space: nowrap;
+    width: 7.2em;
+  }
+
+  .table code {
+    color: #0f172a;
+    background: rgba(15, 23, 42, 0.08);
   }
 ---
 
 <!-- _class: lead -->
+
 # はじめての HTML と CSS
+
 ## 2時間半で、ポートフォリオの土台を作る
 
 <p>初学者向けに、書く・確認する・直す を繰り返しながら進めるスライド</p>
@@ -462,8 +506,8 @@ open "http://localhost:8000"
 <!doctype html>
 <html lang="ja">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>My Portfolio</title>
   </head>
   <body>
